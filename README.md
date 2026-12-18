@@ -127,7 +127,3 @@ When the workflow finishes, Apple processes the upload. After processing, the bu
 - Never commit `.p12` files, `.mobileprovision` files, passwords or tokens to this repository.
 - Keep all credentials in GitHub secrets or in the Unity DevOps credentials set.
 - If a password or certificate is ever exposed, revoke it and create a new one.
-
-## License
-
-Add a license of your choice, for example MIT.
